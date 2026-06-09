@@ -1,22 +1,22 @@
-# ❤️ Heart Disease Prediction
+# ❤️ Heart Disease Prediction ML
 
-A Machine Learning web application that predicts the likelihood of heart disease based on patient health parameters.
+Machine Learning based Heart Disease Prediction System built using SVM (Support Vector Machine) and Streamlit.
 
-## Features
+## 🚀 Features
 
-- Data Cleaning & Preprocessing
-- Feature Encoding
+- Data Cleaning
+- Data Preprocessing
+- One Hot Encoding
 - Feature Scaling
-- SVM Classifier
 - Hyperparameter Tuning
-- Streamlit Web Application
+- Interactive Streamlit Dashboard
 
-## Model Performance
+## 📊 Model Performance
 
-- Accuracy: ~87%
-- F1 Score: ~89%
+- Accuracy: 87%+
+- F1 Score: 89%+
 
-## Technologies Used
+## 🛠 Tech Stack
 
 - Python
 - Pandas
@@ -25,8 +25,12 @@ A Machine Learning web application that predicts the likelihood of heart disease
 - Streamlit
 - Joblib
 
-## Run Locally
+## ▶ Run Locally
 
-pip install -r requirements.txt
-
+```bash
 streamlit run app.py
+```
+
+## Live Demo
+
+https://heart-disease-prediction-ml-rm3hjdtbmjbukpcpm4hzkw.streamlit.app
